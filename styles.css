@@ -1,0 +1,101 @@
+body{
+
+margin:0;
+background:#d3d3d3;
+font-family:'Poppins',sans-serif;
+
+}
+
+.container{
+
+display:flex;
+max-width:900px;
+margin:40px auto;
+background:white;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+}
+
+/* SIDEBAR */
+
+.sidebar{
+
+width:35%;
+background:#1f2a38;
+color:white;
+padding:30px;
+
+}
+
+.sidebar h1{
+
+text-align:center;
+margin-bottom:5px;
+
+}
+
+.titulo{
+
+text-align:center;
+opacity:0.8;
+margin-bottom:30px;
+
+}
+
+.seccion{
+
+margin-bottom:25px;
+
+}
+
+.seccion h3{
+
+border-bottom:1px solid rgba(255,255,255,0.3);
+padding-bottom:5px;
+margin-bottom:10px;
+
+}
+
+/* LISTAS */
+
+.sidebar ul{
+
+padding-left:20px;
+
+}
+
+.sidebar li{
+
+margin-bottom:6px;
+
+}
+
+/* CONTENIDO DERECHO */
+
+.contenido{
+
+width:65%;
+padding:40px;
+
+}
+
+.contenido h2{
+
+color:#1f2a38;
+border-bottom:2px solid #eee;
+padding-bottom:5px;
+margin-top:0;
+
+}
+
+.item{
+
+margin-bottom:15px;
+
+}
+
+.puesto{
+
+color:#555;
+
+}
